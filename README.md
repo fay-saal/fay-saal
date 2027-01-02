@@ -108,10 +108,8 @@ Comprehensive all-in-one Discord bot — moderation, auto-mod, logging, giveaway
 
 [![X](https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white)](https://x.com/fay__saal)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hossain1992kamal@gmail.com)
-[![Portfolio](https://img.shields.io/badge/Portfolio-0e7c3f?style=for-the-badge&logo=vercel&logoColor=white)](#)
-[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](#)
-
-*(Portfolio / Discord server invite — drop the links in whenever, I've left them as placeholders)*
+[![Portfolio](https://img.shields.io/badge/Portfolio-0e7c3f?style=for-the-badge&logo=vercel&logoColor=white)](https://fay-saal.github.io/)
+[![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/9W6W7KX4vC)
 
 </div>
 
@@ -164,7 +162,7 @@ Comprehensive all-in-one Discord bot — moderation, auto-mod, logging, giveaway
 <img height="180em" src="https://github-readme-stats.vercel.app/api?username=fay-saal&show_icons=true&theme=dracula&hide_border=true&count_private=true"/>
 <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=fay-saal&layout=compact&theme=dracula&hide_border=true"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=fay-saal&theme=dracula&hide_border=true" />
+<img src="https://streak-stats.demolab.com/?user=fay-saal&theme=dracula&hide_border=true" />
 
 </div>
 
@@ -175,8 +173,6 @@ Comprehensive all-in-one Discord bot — moderation, auto-mod, logging, giveaway
 <div align="center">
 
 <img src="https://raw.githubusercontent.com/fay-saal/fay-saal/output/github-contribution-grid-snake-dark.svg" width="100%" />
-
-*(generated automatically by the GitHub Action in `.github/workflows/snake.yml` — first run populates this after you push)*
 
 </div>
 
@@ -205,8 +201,6 @@ Comprehensive all-in-one Discord bot — moderation, auto-mod, logging, giveaway
 
 *// running on caffeine, curiosity, and suspiciously specific error messages.*
 
-[![Buy Me A Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buymeacoffee&logoColor=black)](#)
-[![Ko-fi](https://img.shields.io/badge/Ko--fi-FF5E5B?style=for-the-badge&logo=kofi&logoColor=white)](#)
 
 </div>
 
